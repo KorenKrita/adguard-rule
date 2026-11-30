@@ -1,5 +1,5 @@
 ! Title: Merged Whitelist
-! Updated: 2026-11-29 05:44:41 UTC
+! Updated: 2026-11-30 06:20:26 UTC
 ! Total: 3809 rules
 ! Sources:
 !   - 去广告规则 - 酷安反馈反馈 Allow: 4415 total, 4415 used (100.0%) - https://raw.githubusercontent.com/qq5460168/666/master/allow.txt
